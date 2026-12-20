@@ -1,0 +1,1730 @@
+==============================================================================
+TYPE 2 : PROTOCOLE - liaison de la preuve à l'ordonnance (ctx)
+==============================================================================
+date            : 2026-12-12 20:27:36
+machine         : x86_64, 2 coeurs, Python 3.13.18
+corps           : Fermat p = 257 = 2^8 + 1, extension F_257[X]/(X^8 - 3), générateur 3, domaine L = 3·<w_M>
+défis           : tirés dans le extension F_{257^8}
+trace           : calendrier de 16 jours J_0..J_15 (1 = dose, 0 = repos)
+contraintes     : C1 booléanité, C2 J(i+2) = J(i+1) xor J(i), C3 J15 = y, C4 graine non nulle
+production      : q = 32 requêtes, facteur 8, 55 bits, politique ≥ 48 bits, preuve de 65413 octets
+
+FAILLE = preuve acceptée pour un contexte différent de celui pour lequel elle a été produite.
+
+------------------------------------------------------------------------------
+CLASSE 2.A : Rejeu : nonce modifié
+construction : le serveur émet un nouveau nonce, l'attaquant rejoue l'ancienne preuve ; 3 calendriers conformes × 64 bits du champ 'nonce' = 192 cas
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 nonce bit  0          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  1          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  2          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  3          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  4          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  5          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  6          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  7          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  8          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit  9          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 10          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 11          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 12          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 13          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 14          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 15          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 16          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 17          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 18          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 19          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 20          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 21          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 22          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 23          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 24          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 25          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 26          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 27          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 28          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 29          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 30          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 31          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 32          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 33          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 34          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 35          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 36          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 37          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 38          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 39          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 40          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 41          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 42          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 43          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 44          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 45          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 46          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 47          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 48          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 49          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 50          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 51          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 52          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 53          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 54          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 55          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 56          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 57          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 58          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 59          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 60          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 61          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 62          étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce bit 63          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  0          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  1          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  2          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  3          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  4          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  5          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  6          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  7          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  8          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit  9          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 10          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 11          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 12          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 13          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 14          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 15          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 16          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 17          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 18          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 19          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 20          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 21          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 22          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 23          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 24          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 25          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 26          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 27          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 28          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 29          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 30          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 31          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 32          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 33          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 34          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 35          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 36          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 37          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 38          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 39          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 40          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 41          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 42          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 43          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 44          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 45          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 46          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 47          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 48          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 49          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 50          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 51          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 52          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 53          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 54          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 55          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 56          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 57          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 58          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 59          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 60          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 61          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 62          étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce bit 63          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  0          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  1          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  2          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  3          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  4          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  5          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  6          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  7          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  8          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit  9          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 10          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 11          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 12          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 13          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 14          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 15          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 16          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 17          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 18          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 19          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 20          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 21          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 22          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 23          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 24          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 25          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 26          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 27          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 28          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 29          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 30          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 31          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 32          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 33          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 34          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 35          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 36          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 37          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 38          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 39          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 40          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 41          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 42          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 43          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 44          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 45          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 46          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 47          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 48          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 49          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 50          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 51          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 52          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 53          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 54          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 55          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 56          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 57          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 58          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 59          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 60          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 61          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 62          étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce bit 63          étape=ood                  
+  => 192 cas ; verdicts : {'REJET': 192}
+     étapes de rejet / acceptation : {'ood': 192}
+
+------------------------------------------------------------------------------
+CLASSE 2.B : Relais vers un autre vérificateur
+construction : la preuve destinée au serveur A est présentée au serveur B ; 3 calendriers conformes × 64 bits du champ 'verifier_id' = 192 cas
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 verifier_id bit  0    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  1    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  2    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  3    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  4    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  5    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  6    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  7    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  8    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit  9    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 10    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 11    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 12    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 13    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 14    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 15    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 16    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 17    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 18    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 19    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 20    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 21    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 22    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 23    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 24    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 25    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 26    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 27    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 28    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 29    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 30    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 31    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 32    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 33    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 34    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 35    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 36    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 37    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 38    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 39    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 40    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 41    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 42    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 43    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 44    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 45    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 46    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 47    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 48    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 49    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 50    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 51    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 52    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 53    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 54    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 55    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 56    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 57    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 58    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 59    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 60    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 61    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 62    étape=ood                  
+  [REJET   ] trace=0110110110110110 verifier_id bit 63    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  0    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  1    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  2    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  3    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  4    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  5    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  6    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  7    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  8    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit  9    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 10    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 11    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 12    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 13    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 14    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 15    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 16    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 17    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 18    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 19    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 20    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 21    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 22    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 23    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 24    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 25    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 26    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 27    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 28    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 29    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 30    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 31    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 32    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 33    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 34    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 35    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 36    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 37    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 38    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 39    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 40    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 41    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 42    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 43    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 44    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 45    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 46    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 47    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 48    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 49    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 50    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 51    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 52    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 53    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 54    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 55    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 56    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 57    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 58    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 59    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 60    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 61    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 62    étape=ood                  
+  [REJET   ] trace=1011011011011011 verifier_id bit 63    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  0    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  1    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  2    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  3    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  4    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  5    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  6    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  7    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  8    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit  9    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 10    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 11    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 12    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 13    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 14    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 15    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 16    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 17    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 18    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 19    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 20    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 21    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 22    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 23    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 24    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 25    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 26    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 27    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 28    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 29    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 30    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 31    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 32    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 33    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 34    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 35    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 36    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 37    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 38    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 39    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 40    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 41    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 42    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 43    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 44    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 45    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 46    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 47    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 48    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 49    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 50    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 51    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 52    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 53    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 54    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 55    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 56    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 57    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 58    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 59    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 60    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 61    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 62    étape=ood                  
+  [REJET   ] trace=1101101101101101 verifier_id bit 63    étape=ood                  
+  => 192 cas ; verdicts : {'REJET': 192}
+     étapes de rejet / acceptation : {'ood': 192}
+
+------------------------------------------------------------------------------
+CLASSE 2.C : Substitution de l'ordonnance
+construction : même preuve, autre ordonnance ; 3 calendriers conformes × 64 bits du champ 'prescription' = 192 cas
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 prescription bit  0   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  1   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  2   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  3   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  4   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  5   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  6   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  7   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  8   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit  9   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 10   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 11   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 12   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 13   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 14   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 15   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 16   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 17   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 18   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 19   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 20   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 21   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 22   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 23   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 24   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 25   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 26   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 27   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 28   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 29   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 30   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 31   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 32   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 33   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 34   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 35   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 36   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 37   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 38   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 39   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 40   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 41   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 42   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 43   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 44   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 45   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 46   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 47   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 48   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 49   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 50   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 51   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 52   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 53   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 54   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 55   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 56   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 57   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 58   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 59   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 60   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 61   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 62   étape=ood                  
+  [REJET   ] trace=0110110110110110 prescription bit 63   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  0   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  1   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  2   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  3   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  4   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  5   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  6   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  7   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  8   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit  9   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 10   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 11   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 12   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 13   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 14   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 15   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 16   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 17   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 18   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 19   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 20   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 21   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 22   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 23   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 24   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 25   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 26   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 27   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 28   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 29   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 30   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 31   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 32   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 33   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 34   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 35   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 36   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 37   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 38   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 39   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 40   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 41   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 42   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 43   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 44   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 45   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 46   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 47   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 48   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 49   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 50   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 51   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 52   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 53   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 54   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 55   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 56   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 57   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 58   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 59   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 60   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 61   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 62   étape=ood                  
+  [REJET   ] trace=1011011011011011 prescription bit 63   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  0   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  1   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  2   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  3   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  4   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  5   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  6   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  7   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  8   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit  9   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 10   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 11   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 12   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 13   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 14   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 15   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 16   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 17   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 18   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 19   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 20   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 21   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 22   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 23   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 24   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 25   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 26   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 27   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 28   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 29   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 30   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 31   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 32   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 33   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 34   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 35   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 36   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 37   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 38   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 39   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 40   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 41   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 42   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 43   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 44   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 45   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 46   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 47   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 48   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 49   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 50   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 51   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 52   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 53   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 54   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 55   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 56   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 57   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 58   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 59   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 60   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 61   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 62   étape=ood                  
+  [REJET   ] trace=1101101101101101 prescription bit 63   étape=ood                  
+  => 192 cas ; verdicts : {'REJET': 192}
+     étapes de rejet / acceptation : {'ood': 192}
+
+------------------------------------------------------------------------------
+CLASSE 2.D : Substitution du patient
+construction : même preuve, autre pseudonyme de patient ; 3 calendriers conformes × 64 bits du champ 'patient' = 192 cas
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 patient bit  0        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  1        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  2        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  3        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  4        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  5        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  6        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  7        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  8        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit  9        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 10        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 11        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 12        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 13        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 14        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 15        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 16        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 17        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 18        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 19        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 20        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 21        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 22        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 23        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 24        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 25        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 26        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 27        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 28        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 29        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 30        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 31        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 32        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 33        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 34        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 35        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 36        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 37        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 38        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 39        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 40        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 41        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 42        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 43        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 44        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 45        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 46        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 47        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 48        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 49        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 50        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 51        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 52        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 53        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 54        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 55        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 56        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 57        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 58        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 59        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 60        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 61        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 62        étape=ood                  
+  [REJET   ] trace=0110110110110110 patient bit 63        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  0        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  1        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  2        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  3        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  4        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  5        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  6        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  7        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  8        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit  9        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 10        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 11        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 12        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 13        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 14        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 15        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 16        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 17        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 18        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 19        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 20        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 21        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 22        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 23        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 24        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 25        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 26        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 27        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 28        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 29        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 30        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 31        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 32        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 33        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 34        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 35        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 36        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 37        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 38        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 39        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 40        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 41        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 42        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 43        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 44        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 45        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 46        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 47        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 48        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 49        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 50        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 51        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 52        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 53        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 54        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 55        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 56        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 57        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 58        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 59        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 60        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 61        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 62        étape=ood                  
+  [REJET   ] trace=1011011011011011 patient bit 63        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  0        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  1        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  2        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  3        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  4        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  5        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  6        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  7        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  8        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit  9        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 10        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 11        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 12        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 13        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 14        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 15        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 16        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 17        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 18        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 19        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 20        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 21        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 22        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 23        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 24        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 25        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 26        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 27        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 28        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 29        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 30        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 31        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 32        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 33        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 34        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 35        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 36        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 37        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 38        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 39        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 40        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 41        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 42        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 43        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 44        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 45        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 46        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 47        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 48        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 49        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 50        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 51        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 52        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 53        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 54        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 55        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 56        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 57        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 58        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 59        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 60        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 61        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 62        étape=ood                  
+  [REJET   ] trace=1101101101101101 patient bit 63        étape=ood                  
+  => 192 cas ; verdicts : {'REJET': 192}
+     étapes de rejet / acceptation : {'ood': 192}
+
+------------------------------------------------------------------------------
+CLASSE 2.E : Prolongation de l'expiration
+construction : même preuve, date d'expiration changée ; 3 calendriers conformes × 64 bits du champ 'expiry' = 192 cas
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 expiry bit  0         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  1         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  2         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  3         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  4         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  5         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  6         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  7         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  8         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit  9         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 10         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 11         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 12         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 13         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 14         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 15         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 16         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 17         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 18         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 19         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 20         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 21         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 22         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 23         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 24         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 25         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 26         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 27         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 28         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 29         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 30         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 31         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 32         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 33         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 34         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 35         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 36         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 37         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 38         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 39         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 40         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 41         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 42         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 43         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 44         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 45         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 46         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 47         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 48         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 49         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 50         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 51         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 52         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 53         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 54         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 55         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 56         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 57         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 58         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 59         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 60         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 61         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 62         étape=ood                  
+  [REJET   ] trace=0110110110110110 expiry bit 63         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  0         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  1         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  2         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  3         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  4         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  5         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  6         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  7         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  8         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit  9         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 10         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 11         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 12         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 13         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 14         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 15         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 16         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 17         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 18         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 19         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 20         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 21         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 22         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 23         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 24         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 25         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 26         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 27         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 28         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 29         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 30         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 31         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 32         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 33         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 34         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 35         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 36         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 37         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 38         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 39         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 40         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 41         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 42         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 43         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 44         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 45         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 46         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 47         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 48         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 49         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 50         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 51         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 52         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 53         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 54         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 55         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 56         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 57         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 58         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 59         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 60         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 61         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 62         étape=ood                  
+  [REJET   ] trace=1011011011011011 expiry bit 63         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  0         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  1         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  2         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  3         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  4         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  5         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  6         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  7         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  8         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit  9         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 10         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 11         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 12         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 13         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 14         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 15         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 16         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 17         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 18         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 19         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 20         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 21         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 22         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 23         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 24         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 25         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 26         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 27         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 28         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 29         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 30         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 31         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 32         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 33         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 34         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 35         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 36         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 37         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 38         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 39         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 40         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 41         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 42         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 43         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 44         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 45         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 46         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 47         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 48         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 49         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 50         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 51         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 52         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 53         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 54         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 55         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 56         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 57         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 58         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 59         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 60         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 61         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 62         étape=ood                  
+  [REJET   ] trace=1101101101101101 expiry bit 63         étape=ood                  
+  => 192 cas ; verdicts : {'REJET': 192}
+     étapes de rejet / acceptation : {'ood': 192}
+
+------------------------------------------------------------------------------
+CLASSE 2.F : Changement du statut final y
+construction : même preuve, autre statut annoncé ; 3 calendriers conformes × 64 bits du champ 'y' = 192 cas
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 y bit  0              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  1              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  2              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  3              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  4              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  5              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  6              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  7              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  8              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit  9              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 10              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 11              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 12              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 13              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 14              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 15              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 16              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 17              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 18              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 19              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 20              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 21              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 22              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 23              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 24              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 25              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 26              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 27              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 28              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 29              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 30              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 31              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 32              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 33              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 34              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 35              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 36              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 37              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 38              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 39              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 40              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 41              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 42              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 43              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 44              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 45              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 46              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 47              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 48              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 49              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 50              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 51              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 52              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 53              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 54              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 55              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 56              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 57              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 58              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 59              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 60              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 61              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 62              étape=ood                  
+  [REJET   ] trace=0110110110110110 y bit 63              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  0              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  1              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  2              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  3              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  4              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  5              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  6              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  7              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  8              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit  9              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 10              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 11              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 12              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 13              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 14              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 15              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 16              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 17              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 18              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 19              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 20              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 21              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 22              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 23              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 24              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 25              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 26              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 27              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 28              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 29              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 30              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 31              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 32              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 33              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 34              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 35              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 36              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 37              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 38              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 39              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 40              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 41              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 42              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 43              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 44              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 45              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 46              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 47              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 48              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 49              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 50              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 51              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 52              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 53              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 54              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 55              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 56              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 57              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 58              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 59              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 60              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 61              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 62              étape=ood                  
+  [REJET   ] trace=1011011011011011 y bit 63              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  0              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  1              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  2              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  3              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  4              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  5              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  6              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  7              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  8              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit  9              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 10              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 11              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 12              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 13              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 14              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 15              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 16              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 17              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 18              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 19              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 20              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 21              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 22              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 23              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 24              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 25              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 26              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 27              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 28              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 29              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 30              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 31              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 32              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 33              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 34              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 35              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 36              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 37              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 38              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 39              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 40              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 41              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 42              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 43              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 44              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 45              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 46              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 47              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 48              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 49              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 50              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 51              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 52              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 53              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 54              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 55              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 56              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 57              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 58              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 59              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 60              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 61              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 62              étape=ood                  
+  [REJET   ] trace=1101101101101101 y bit 63              étape=ood                  
+  => 192 cas ; verdicts : {'REJET': 192}
+     étapes de rejet / acceptation : {'ood': 192}
+
+------------------------------------------------------------------------------
+CLASSE 2.G : Rejeu sur 300 nonces aléatoires
+construction : 3 calendriers × 100 nonces tirés au hasard (graine fixe)
+------------------------------------------------------------------------------
+  [REJET   ] trace=0110110110110110 nonce=f2a74de452e6b438 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=6513270e269e0d37 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=0c5c7fd0a6a3a450 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=d23f0824128b2f33 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=1818e811892f902b étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=9531985d5d9dc9f8 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=e8e25d940ed90475 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=36f675cc81e74ef5 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=1600a35a099950d8 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=6b0d549b6f03675a étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=3d9c172411e20b8f étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=8d116ece1738f7d9 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=0f21ddb66cad4a26 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=90c192cfd3ac94af étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=f28c105d1fb17c23 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=a170b33839263059 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=953f48f1a09f76b5 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=0fd630f1f29d0da9 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=95e60af593bd04cf étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=0cb1e29c658cda14 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=3898d190f9ebdacc étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=8e81973e0becd7b0 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=2217beaddbc496cb étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=6b4cb2424a23d596 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=8a6a63ec24ede6a4 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=922766581e27a1c0 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=8f6d05584ef8aa38 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=ae97ba94d0eda82f étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=1a61dbe22e44158b étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=923a736994e3bf91 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=301850c5a38fd547 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=18f135d25f557203 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=b64ce4228c38fb29 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=907a70c31012f037 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=9e7769b10f4205b4 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=7f15052434b9b5df étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=881ed162ae2eb154 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=c6f877186d76b07e étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=7731af10506bf2ef étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=ec66a78795e761d1 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=5c90a9587403e430 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=3f98e2774cbd87ad étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=2e05319acb5c7427 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=c7a2ea20b2f14c94 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=14f4733f3e7d1bfb étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=4cdd2055930d6eaf étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=7ebff20686734721 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=57ee05cde00902c7 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=72e6cc3ababced20 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=9be4bcfc49b64a08 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=12bd4acefaecbd38 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=830e07bc1e398f10 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=2a3af4d46b0a18e8 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=5790f82ec1d3fcff étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=eeeacbe226e87555 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=6bf46c697d2caf82 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=f646e1f40a097c97 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=13deef86ab1031d0 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=8ede0d7ac3baea9e étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=ca02135e92b1d3f2 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=d17f9acae01f5057 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=571242425051c1cc étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=59a54a7bb1fee08f étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=7f26144b98289fcd étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=cc011cdd9474031b étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=119a72d174c9df6a étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=17f5e837d70820fe étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=451abd81f1d69ed6 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=b2715945795e8229 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=10a3d6b2aa05e11a étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=bb2d420f0f88080b étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=4f426dcbb394fb36 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=93f448b3a5aa3c81 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=ae658f33fe3b890b étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=72158370d269a9a5 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=b774eb5248db40af étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=e315128862c33a4f étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=58d5563dab2cd31e étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=f0ce583505c6af07 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=5affb2297631a992 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=9c6539382b0537e6 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=7e62aa0a1df9fd78 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=37dc76fb0f17a300 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=49952399c4aaeac1 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=bd0561e6211c70cf étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=65dc9f503f63af83 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=eab477d26415479c étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=7f1b103cdf1582b0 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=2a96fb1a14a0f9e7 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=66d2287672fdf202 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=4720771f8ca81811 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=230d977ee2257159 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=6e36aab0d1bc52d9 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=8cdb305fdd2e1609 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=b4d66a3a47469a4d étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=fc891b4a6a50df4d étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=aec6f0245bd86d40 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=616499c9e25a7605 étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=3b1287fff52ddf5d étape=ood                  
+  [REJET   ] trace=0110110110110110 nonce=153e7c2a26a2c0bd étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=26bb7dbd2d1c9af0 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=a8948c893b618676 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=0316909e3bbbe9ea étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=d4c28c2e7c26847f étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=2eae05cf96d0cc5f étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=482c9cbc43435cc5 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=254b0c4e010c4759 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=88daf4016b4013ef étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9c1caaf75e8766ed étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=519088f590fbbd11 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=20203626f3fe39c0 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=dbf4a8b2b0c4312d étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=f341e07a83f73f16 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=a7abe1c29e1a8ef4 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=bd628881ad1b72db étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=74e69a5d0dd27a65 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=def88334e647cb8f étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=f3aed0b6c7ac1491 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=ae3a2b7fdfe01893 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=8f2c6ec8cc4169a3 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=65e7e4236472f1a3 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=64e50cad66237a04 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7b45145c1a81682c étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=66836886a260cd0b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=30cbc97d0fef7928 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=fc132d0d113db17d étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=70ccec313571810a étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=1c2442f9298cb3a5 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=99c94309570dc195 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=1a358ca00d75985d étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9118bb16000f49c8 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=895fd7b326b94c7f étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=f2ee4e4519f9919c étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9d1de2a05d158a2f étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=1200339d068739fa étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=353c631cdfd43f37 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=6050914a9d33a01c étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=a268aa872607679d étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=f4998d7c4093f6de étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9a2ef80f58ee8571 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7961fd925d39d0a8 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=1d87cec31f7296ab étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7cf20724d953ee26 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=fa529ba3fe3bfada étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7afb2c68774b15d7 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=4fd58dbe7bdc968b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=24e4e25a15fc899e étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=bfeaa1551a28f7b3 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=bd87a86557b6fb7e étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7a86f7a243c71b9a étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=b12aa1f6d42fddbb étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=842e7fc229540a6e étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=3488f87605e999f3 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=f3b7a50df373ca53 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=5c9bcf35873be078 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=b0a844e52587be6b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=ea0575438b0d590b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=c215a82a06ec41ad étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=4c4f9b0687322e25 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=a49636a2fa7f0eab étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=174c77a2dd02de92 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=d86f40f6b239f3c7 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=84b5a81842d87208 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=e883a1d45de00997 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=5b0ee76f2ac34446 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=3908f227c59db916 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=8aa4248c8857f9a4 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=80b0c08bc7702420 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=a2eddbbd5464ecc2 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9cfc865239194242 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=c9d488b1cfbf3360 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=c2216b02fc241d0b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=31f51707da45e18a étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=3d4882a5ce5b2a92 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=66934036d17e4497 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=cda6c6fdbd685167 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=332dd3313a0b9965 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7e26f36a8483f8b8 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=bb2313f55b06258e étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=fd56a926076b3e36 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=ca44eb860726e25c étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=78e4b98d4787f93b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=3192b70442594052 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9aea6429b1491e24 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=5822cb77f4de2c08 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=cefe2a1f727d8349 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=b91ee9e5efe09f07 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=597a1ecffcf00fec étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=f979d04af47aebdd étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=149e259b5d58c705 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=1a26f88938703800 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=785729763a12917c étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=5675f6ad325b55dd étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=7b8f2ab53451d013 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=fc3947249fc2d0a1 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=9c3a23cde67a9b75 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=007d1034d726c86b étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=e8c147437abec539 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=5810d60ea72991b9 étape=ood                  
+  [REJET   ] trace=1011011011011011 nonce=a4a45effccb573d9 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=d5ab8b4d15b40aeb étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=1eb20109a91c2439 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=63771407e8e72789 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=b6246771c8450070 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=330698a1c0093492 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e39639be7a605a91 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=6f15b6ad2db3997f étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=a2c68e45ca04c79f étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=16353d03551fd8f9 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=f237e45acd02c5e1 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=b8c9817af8be8831 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=7691b06f6555abfe étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=be4c5ce666c1494e étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=15bd448ff26149ed étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=28aaca51b98c67c2 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=fe3c9c8f2b855c1f étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=070d710920859634 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=973f798626b1cffc étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=77216e9ee7a46309 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=a7e6529bce76e9f4 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=9c9011ef256badf9 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=988af3fbd39630d6 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=796f74adfaf55496 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=effddeeaa842bc19 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=27e9e06f59b44e92 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=8c5c715f8c74fc1e étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=057a40b22188287e étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=cca2a92b03a56cc1 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=b9f3635cf88c422b étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=1a4f44f9a6511445 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=bfdefc1586ce03f9 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=23a5ef88ef02090b étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=fc8e80b36f0e2289 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=31dec4f4df2a8b79 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=dfb85c0dd37ee915 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=072a98d23606defc étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=3678bc8d40783f0a étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=804c25d64affdcd1 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=c38084a03d93fd4c étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=537409029620bf0d étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=8b5ab3ee4265bb31 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=d58dcdb46b446806 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=0f977044218e0b7b étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=bd6b881ae8f6e0bd étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e5cfedfa5a9196f0 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=a997f351754a09cd étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=d0a6ec179556585e étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=844a7034e77ffe48 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=d3bf6d016bae4b5b étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e0cfab4ceaefc4d2 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=2179b37d806c10b5 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=26debfdb8825ae56 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=82b3359986048719 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=df70301704c9d78d étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=c6c91b9270ac06ac étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=9bca3cb72ee0289d étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=c6aa7d550101b811 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=265974a7cc966f46 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=243d35702c1eea1f étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=9e7d6b377936d536 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=1ece615db9a6442e étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=0fcf31ca8e752fdf étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=aead44b0537390e5 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=87ddaeb784b28054 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=7b8444d18e317041 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=c6c80e2bc8c614b2 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e21b37ca1b29fc99 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=0e8bec948f6f915f étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=30f970583f9d52f9 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=0acd8be146e40990 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=1905d591c5b2e75a étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=73c1cd2c81f98b52 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=072235c28fcd7f40 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e4ddf9b9c28ee907 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=1038f0b5e998d0ee étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=535b6a437178ba0a étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=f92e23399ccea098 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=9b2bd6c0816bee06 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=330c16a3831d03bf étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=46f5a1b4b156d1ad étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=8216858f73ccef03 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=ceaf4915888564e8 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=81fc069e7a609683 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=3f665edef10637ce étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=85f1115bb2fff17b étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e040015ce064a114 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=ed84e91ef132bf2d étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=ec3b96054274a3eb étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=e48b96628f3c4be3 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=33dcd77ff179f2d2 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=729135bdd70a39d1 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=6aa8b9e0231b3e14 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=6471fde41f229dd0 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=50e40d54712ea6b3 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=abd0d7fb12926185 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=6da79a873d9a8079 étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=3672d6ae12b80aed étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=4d82feacab6286cd étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=1f525265c8b007ee étape=ood                  
+  [REJET   ] trace=1101101101101101 nonce=c6e50df2e5a3863e étape=ood                  
+  => 300 cas ; verdicts : {'REJET': 300}
+     étapes de rejet / acceptation : {'ood': 300}
+
+------------------------------------------------------------------------------
+CLASSE 2.H : Épissage de deux preuves valides
+construction : 6 preuves (3 calendriers × 2 nonces) ; pour chaque couple ordonné (30), un des 6 morceaux de la 1re est remplacé par celui de la 2e : 180 cas
+------------------------------------------------------------------------------
+  [REJET   ] P0<-P1 racine_trace                          étape=ood                  
+  [REJET   ] P0<-P1 racine_composition                    étape=ood                  
+  [REJET   ] P0<-P1 valeurs_OOD                           étape=ood                  
+  [REJET   ] P0<-P1 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P0<-P1 couche_finale                         étape=merkle_trace         
+  [REJET   ] P0<-P1 ouvertures                            étape=merkle_trace         
+  [REJET   ] P0<-P2 racine_trace                          étape=ood                  
+  [REJET   ] P0<-P2 racine_composition                    étape=ood                  
+  [REJET   ] P0<-P2 valeurs_OOD                           étape=ood                  
+  [REJET   ] P0<-P2 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P0<-P2 couche_finale                         étape=merkle_trace         
+  [REJET   ] P0<-P2 ouvertures                            étape=merkle_trace         
+  [NEUTRE  ] P0<-P3 racine_trace                          étape=identique            morceau identique
+  [REJET   ] P0<-P3 racine_composition                    étape=ood                  
+  [REJET   ] P0<-P3 valeurs_OOD                           étape=ood                  
+  [REJET   ] P0<-P3 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P0<-P3 couche_finale                         étape=merkle_trace         
+  [REJET   ] P0<-P3 ouvertures                            étape=merkle_trace         
+  [REJET   ] P0<-P4 racine_trace                          étape=ood                  
+  [REJET   ] P0<-P4 racine_composition                    étape=ood                  
+  [REJET   ] P0<-P4 valeurs_OOD                           étape=ood                  
+  [REJET   ] P0<-P4 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P0<-P4 couche_finale                         étape=merkle_trace         
+  [REJET   ] P0<-P4 ouvertures                            étape=merkle_trace         
+  [REJET   ] P0<-P5 racine_trace                          étape=ood                  
+  [REJET   ] P0<-P5 racine_composition                    étape=ood                  
+  [REJET   ] P0<-P5 valeurs_OOD                           étape=ood                  
+  [REJET   ] P0<-P5 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P0<-P5 couche_finale                         étape=merkle_trace         
+  [REJET   ] P0<-P5 ouvertures                            étape=merkle_trace         
+  [REJET   ] P1<-P0 racine_trace                          étape=ood                  
+  [REJET   ] P1<-P0 racine_composition                    étape=ood                  
+  [REJET   ] P1<-P0 valeurs_OOD                           étape=ood                  
+  [REJET   ] P1<-P0 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P1<-P0 couche_finale                         étape=merkle_trace         
+  [REJET   ] P1<-P0 ouvertures                            étape=merkle_trace         
+  [REJET   ] P1<-P2 racine_trace                          étape=ood                  
+  [REJET   ] P1<-P2 racine_composition                    étape=ood                  
+  [REJET   ] P1<-P2 valeurs_OOD                           étape=ood                  
+  [REJET   ] P1<-P2 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P1<-P2 couche_finale                         étape=merkle_trace         
+  [REJET   ] P1<-P2 ouvertures                            étape=merkle_trace         
+  [REJET   ] P1<-P3 racine_trace                          étape=ood                  
+  [REJET   ] P1<-P3 racine_composition                    étape=ood                  
+  [REJET   ] P1<-P3 valeurs_OOD                           étape=ood                  
+  [REJET   ] P1<-P3 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P1<-P3 couche_finale                         étape=merkle_trace         
+  [REJET   ] P1<-P3 ouvertures                            étape=merkle_trace         
+  [NEUTRE  ] P1<-P4 racine_trace                          étape=identique            morceau identique
+  [REJET   ] P1<-P4 racine_composition                    étape=ood                  
+  [REJET   ] P1<-P4 valeurs_OOD                           étape=ood                  
+  [REJET   ] P1<-P4 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P1<-P4 couche_finale                         étape=merkle_trace         
+  [REJET   ] P1<-P4 ouvertures                            étape=merkle_trace         
+  [REJET   ] P1<-P5 racine_trace                          étape=ood                  
+  [REJET   ] P1<-P5 racine_composition                    étape=ood                  
+  [REJET   ] P1<-P5 valeurs_OOD                           étape=ood                  
+  [REJET   ] P1<-P5 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P1<-P5 couche_finale                         étape=merkle_trace         
+  [REJET   ] P1<-P5 ouvertures                            étape=merkle_trace         
+  [REJET   ] P2<-P0 racine_trace                          étape=ood                  
+  [REJET   ] P2<-P0 racine_composition                    étape=ood                  
+  [REJET   ] P2<-P0 valeurs_OOD                           étape=ood                  
+  [REJET   ] P2<-P0 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P2<-P0 couche_finale                         étape=merkle_trace         
+  [REJET   ] P2<-P0 ouvertures                            étape=merkle_trace         
+  [REJET   ] P2<-P1 racine_trace                          étape=ood                  
+  [REJET   ] P2<-P1 racine_composition                    étape=ood                  
+  [REJET   ] P2<-P1 valeurs_OOD                           étape=ood                  
+  [REJET   ] P2<-P1 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P2<-P1 couche_finale                         étape=merkle_trace         
+  [REJET   ] P2<-P1 ouvertures                            étape=merkle_trace         
+  [REJET   ] P2<-P3 racine_trace                          étape=ood                  
+  [REJET   ] P2<-P3 racine_composition                    étape=ood                  
+  [REJET   ] P2<-P3 valeurs_OOD                           étape=ood                  
+  [REJET   ] P2<-P3 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P2<-P3 couche_finale                         étape=merkle_trace         
+  [REJET   ] P2<-P3 ouvertures                            étape=merkle_trace         
+  [REJET   ] P2<-P4 racine_trace                          étape=ood                  
+  [REJET   ] P2<-P4 racine_composition                    étape=ood                  
+  [REJET   ] P2<-P4 valeurs_OOD                           étape=ood                  
+  [REJET   ] P2<-P4 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P2<-P4 couche_finale                         étape=merkle_trace         
+  [REJET   ] P2<-P4 ouvertures                            étape=merkle_trace         
+  [NEUTRE  ] P2<-P5 racine_trace                          étape=identique            morceau identique
+  [REJET   ] P2<-P5 racine_composition                    étape=ood                  
+  [REJET   ] P2<-P5 valeurs_OOD                           étape=ood                  
+  [REJET   ] P2<-P5 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P2<-P5 couche_finale                         étape=merkle_trace         
+  [REJET   ] P2<-P5 ouvertures                            étape=merkle_trace         
+  [NEUTRE  ] P3<-P0 racine_trace                          étape=identique            morceau identique
+  [REJET   ] P3<-P0 racine_composition                    étape=ood                  
+  [REJET   ] P3<-P0 valeurs_OOD                           étape=ood                  
+  [REJET   ] P3<-P0 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P3<-P0 couche_finale                         étape=merkle_trace         
+  [REJET   ] P3<-P0 ouvertures                            étape=merkle_trace         
+  [REJET   ] P3<-P1 racine_trace                          étape=ood                  
+  [REJET   ] P3<-P1 racine_composition                    étape=ood                  
+  [REJET   ] P3<-P1 valeurs_OOD                           étape=ood                  
+  [REJET   ] P3<-P1 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P3<-P1 couche_finale                         étape=merkle_trace         
+  [REJET   ] P3<-P1 ouvertures                            étape=merkle_trace         
+  [REJET   ] P3<-P2 racine_trace                          étape=ood                  
+  [REJET   ] P3<-P2 racine_composition                    étape=ood                  
+  [REJET   ] P3<-P2 valeurs_OOD                           étape=ood                  
+  [REJET   ] P3<-P2 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P3<-P2 couche_finale                         étape=merkle_trace         
+  [REJET   ] P3<-P2 ouvertures                            étape=merkle_trace         
+  [REJET   ] P3<-P4 racine_trace                          étape=ood                  
+  [REJET   ] P3<-P4 racine_composition                    étape=ood                  
+  [REJET   ] P3<-P4 valeurs_OOD                           étape=ood                  
+  [REJET   ] P3<-P4 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P3<-P4 couche_finale                         étape=merkle_trace         
+  [REJET   ] P3<-P4 ouvertures                            étape=merkle_trace         
+  [REJET   ] P3<-P5 racine_trace                          étape=ood                  
+  [REJET   ] P3<-P5 racine_composition                    étape=ood                  
+  [REJET   ] P3<-P5 valeurs_OOD                           étape=ood                  
+  [REJET   ] P3<-P5 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P3<-P5 couche_finale                         étape=merkle_trace         
+  [REJET   ] P3<-P5 ouvertures                            étape=merkle_trace         
+  [REJET   ] P4<-P0 racine_trace                          étape=ood                  
+  [REJET   ] P4<-P0 racine_composition                    étape=ood                  
+  [REJET   ] P4<-P0 valeurs_OOD                           étape=ood                  
+  [REJET   ] P4<-P0 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P4<-P0 couche_finale                         étape=merkle_trace         
+  [REJET   ] P4<-P0 ouvertures                            étape=merkle_trace         
+  [NEUTRE  ] P4<-P1 racine_trace                          étape=identique            morceau identique
+  [REJET   ] P4<-P1 racine_composition                    étape=ood                  
+  [REJET   ] P4<-P1 valeurs_OOD                           étape=ood                  
+  [REJET   ] P4<-P1 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P4<-P1 couche_finale                         étape=merkle_trace         
+  [REJET   ] P4<-P1 ouvertures                            étape=merkle_trace         
+  [REJET   ] P4<-P2 racine_trace                          étape=ood                  
+  [REJET   ] P4<-P2 racine_composition                    étape=ood                  
+  [REJET   ] P4<-P2 valeurs_OOD                           étape=ood                  
+  [REJET   ] P4<-P2 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P4<-P2 couche_finale                         étape=merkle_trace         
+  [REJET   ] P4<-P2 ouvertures                            étape=merkle_trace         
+  [REJET   ] P4<-P3 racine_trace                          étape=ood                  
+  [REJET   ] P4<-P3 racine_composition                    étape=ood                  
+  [REJET   ] P4<-P3 valeurs_OOD                           étape=ood                  
+  [REJET   ] P4<-P3 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P4<-P3 couche_finale                         étape=merkle_trace         
+  [REJET   ] P4<-P3 ouvertures                            étape=merkle_trace         
+  [REJET   ] P4<-P5 racine_trace                          étape=ood                  
+  [REJET   ] P4<-P5 racine_composition                    étape=ood                  
+  [REJET   ] P4<-P5 valeurs_OOD                           étape=ood                  
+  [REJET   ] P4<-P5 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P4<-P5 couche_finale                         étape=merkle_trace         
+  [REJET   ] P4<-P5 ouvertures                            étape=merkle_trace         
+  [REJET   ] P5<-P0 racine_trace                          étape=ood                  
+  [REJET   ] P5<-P0 racine_composition                    étape=ood                  
+  [REJET   ] P5<-P0 valeurs_OOD                           étape=ood                  
+  [REJET   ] P5<-P0 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P5<-P0 couche_finale                         étape=merkle_trace         
+  [REJET   ] P5<-P0 ouvertures                            étape=merkle_trace         
+  [REJET   ] P5<-P1 racine_trace                          étape=ood                  
+  [REJET   ] P5<-P1 racine_composition                    étape=ood                  
+  [REJET   ] P5<-P1 valeurs_OOD                           étape=ood                  
+  [REJET   ] P5<-P1 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P5<-P1 couche_finale                         étape=merkle_trace         
+  [REJET   ] P5<-P1 ouvertures                            étape=merkle_trace         
+  [NEUTRE  ] P5<-P2 racine_trace                          étape=identique            morceau identique
+  [REJET   ] P5<-P2 racine_composition                    étape=ood                  
+  [REJET   ] P5<-P2 valeurs_OOD                           étape=ood                  
+  [REJET   ] P5<-P2 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P5<-P2 couche_finale                         étape=merkle_trace         
+  [REJET   ] P5<-P2 ouvertures                            étape=merkle_trace         
+  [REJET   ] P5<-P3 racine_trace                          étape=ood                  
+  [REJET   ] P5<-P3 racine_composition                    étape=ood                  
+  [REJET   ] P5<-P3 valeurs_OOD                           étape=ood                  
+  [REJET   ] P5<-P3 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P5<-P3 couche_finale                         étape=merkle_trace         
+  [REJET   ] P5<-P3 ouvertures                            étape=merkle_trace         
+  [REJET   ] P5<-P4 racine_trace                          étape=ood                  
+  [REJET   ] P5<-P4 racine_composition                    étape=ood                  
+  [REJET   ] P5<-P4 valeurs_OOD                           étape=ood                  
+  [REJET   ] P5<-P4 racines_FRI                           étape=merkle_trace         
+  [REJET   ] P5<-P4 couche_finale                         étape=merkle_trace         
+  [REJET   ] P5<-P4 ouvertures                            étape=merkle_trace         
+  => 180 cas ; verdicts : {'REJET': 174, 'NEUTRE': 6}
+     étapes de rejet / acceptation : {'ood': 84, 'merkle_trace': 90, 'identique': 6}
+
+------------------------------------------------------------------------------
+CLASSE 2.I : Contre-exemple : vérificateur FAIBLE (ctx absent du transcript)
+construction : mêmes rejeux qu'en 2.A à 2.E avec un transcript qui n'absorbe que y ; ces acceptations montrent pourquoi ctx doit entrer dans Fiat-Shamir (ce ne sont pas des failles)
+------------------------------------------------------------------------------
+  champ nonce       : 192/192 rejeux acceptés par le vérificateur faible
+  champ verifier_id : 192/192 rejeux acceptés par le vérificateur faible
+  champ prescription: 192/192 rejeux acceptés par le vérificateur faible
+  champ patient     : 192/192 rejeux acceptés par le vérificateur faible
+  champ expiry      : 192/192 rejeux acceptés par le vérificateur faible
+  => vérificateur faible : 960/960 acceptés ; vérificateur testé : 0 (classes 2.A à 2.E)
+  => 960 cas ; verdicts : {'ACC_FAIBLE': 960}
+     étapes de rejet / acceptation : {'acceptee': 960}
+
+==============================================================================
+BILAN
+==============================================================================
+2.A   Rejeu : nonce modifié                               192 cas  {'REJET': 192}
+2.B   Relais vers un autre vérificateur                   192 cas  {'REJET': 192}
+2.C   Substitution de l'ordonnance                        192 cas  {'REJET': 192}
+2.D   Substitution du patient                             192 cas  {'REJET': 192}
+2.E   Prolongation de l'expiration                        192 cas  {'REJET': 192}
+2.F   Changement du statut final y                        192 cas  {'REJET': 192}
+2.G   Rejeu sur 300 nonces aléatoires                     300 cas  {'REJET': 300}
+2.H   Épissage de deux preuves valides                    180 cas  {'REJET': 174, 'NEUTRE': 6}
+2.I   Contre-exemple : vérificateur FAIBLE (ctx abse      960 cas  {'ACC_FAIBLE': 960}
+TOTAL                                                    2592 cas
+FAILLES : 0
+2.I est une démonstration : ACC_FAIBLE n'est pas compté comme faille.
+durée : 9.0 s

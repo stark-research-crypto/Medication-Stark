@@ -1,0 +1,22 @@
+classe;cas;verdict;etape;detail
+5.A;q=8 β=4;MESURE;0 bits;preuve=0.45ms verif=0.29ms taille=11492
+5.A;q=16 β=4;MESURE;0 bits;preuve=0.47ms verif=0.54ms taille=22756
+5.A;q=24 β=4;MESURE;0 bits;preuve=0.80ms verif=0.80ms taille=34020
+5.A;q=32 β=4;MESURE;0 bits;preuve=0.85ms verif=1.62ms taille=45284
+5.A;q=48 β=4;MESURE;0 bits;preuve=0.62ms verif=1.54ms taille=67812
+5.A;q=64 β=4;MESURE;0 bits;preuve=0.69ms verif=2.03ms taille=90340
+5.A;q=8 β=8;MESURE;0 bits;preuve=0.80ms verif=0.32ms taille=13604
+5.A;q=16 β=8;MESURE;0 bits;preuve=0.84ms verif=0.61ms taille=26916
+5.A;q=24 β=8;MESURE;0 bits;preuve=0.89ms verif=0.88ms taille=40228
+5.A;q=32 β=8;MESURE;0 bits;preuve=0.94ms verif=1.23ms taille=53540
+5.A;q=48 β=8;MESURE;0 bits;preuve=1.16ms verif=1.82ms taille=80164
+5.A;q=64 β=8;MESURE;0 bits;preuve=1.11ms verif=2.31ms taille=106788
+5.B;N=4;MESURE;acceptee;preuve=0.28ms verif=0.56ms taille=21732
+5.B;N=8;MESURE;acceptee;preuve=0.51ms verif=0.85ms taille=36612
+5.B;N=16;MESURE;acceptee;preuve=0.94ms verif=1.17ms taille=53540
+5.C;preuve valide;MESURE;acceptee;verif=1.152ms
+5.C;faux calendrier, naif (rejet au verrou B);MESURE;ood;verif=0.274ms
+5.C;faux calendrier, ood_force (rejet au verrou C);MESURE;fri_pliage_final;verif=0.393ms
+5.C;paramètres faibles (q = 4);MESURE;acceptee;verif=0.164ms
+5.C;octets aléatoires (lecture);MESURE;deserialisation;verif=0.001ms
+5.D;débit;MESURE;1506/s;2000/2000 acceptées

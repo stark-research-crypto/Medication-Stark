@@ -1,0 +1,31 @@
+classe;cas;verdict;etape;detail
+5.A;q=8 β=4;MESURE;7 bits;preuve=1.35ms verif=0.41ms taille=11492
+5.A;q=16 β=4;MESURE;15 bits;preuve=1.10ms verif=0.69ms taille=22756
+5.A;q=24 β=4;MESURE;23 bits;preuve=1.11ms verif=0.97ms taille=34020
+5.A;q=32 β=4;MESURE;31 bits;preuve=1.13ms verif=1.27ms taille=45284
+5.A;q=48 β=4;MESURE;47 bits;preuve=1.25ms verif=2.86ms taille=67812
+5.A;q=64 β=4;MESURE;56 bits;preuve=1.98ms verif=2.41ms taille=90340
+5.A;q=8 β=8;MESURE;15 bits;preuve=1.74ms verif=0.45ms taille=13604
+5.A;q=16 β=8;MESURE;31 bits;preuve=1.80ms verif=1.17ms taille=26916
+5.A;q=24 β=8;MESURE;47 bits;preuve=1.85ms verif=1.07ms taille=40228
+5.A;q=32 β=8;MESURE;55 bits;preuve=1.85ms verif=1.39ms taille=53540
+5.A;q=48 β=8;MESURE;55 bits;preuve=1.96ms verif=2.08ms taille=80164
+5.A;q=64 β=8;MESURE;55 bits;preuve=2.05ms verif=2.68ms taille=106788
+5.A;q=8 β=16;MESURE;23 bits;preuve=3.31ms verif=0.52ms taille=15780
+5.A;q=16 β=16;MESURE;47 bits;preuve=3.34ms verif=0.86ms taille=31140
+5.A;q=24 β=16;MESURE;54 bits;preuve=3.38ms verif=1.21ms taille=46500
+5.A;q=32 β=16;MESURE;54 bits;preuve=3.41ms verif=1.57ms taille=61860
+5.A;q=48 β=16;MESURE;54 bits;preuve=3.55ms verif=2.26ms taille=92580
+5.A;q=64 β=16;MESURE;54 bits;preuve=3.67ms verif=2.95ms taille=123300
+5.B;N=16;MESURE;acceptee;preuve=1.90ms verif=1.41ms taille=53540
+5.B;N=32;MESURE;acceptee;preuve=3.60ms verif=1.84ms taille=72516
+5.B;N=64;MESURE;acceptee;preuve=7.10ms verif=2.21ms taille=93540
+5.B;N=128;MESURE;acceptee;preuve=14.44ms verif=2.73ms taille=116612
+5.B;N=256;MESURE;acceptee;preuve=29.20ms verif=3.29ms taille=141732
+5.B;N=512;MESURE;acceptee;preuve=63.28ms verif=3.87ms taille=168900
+5.C;preuve valide;MESURE;acceptee;verif=1.416ms
+5.C;faux calendrier, naif (rejet au verrou B);MESURE;ood;verif=0.307ms
+5.C;faux calendrier, ood_force (rejet au verrou C);MESURE;fri_pliage_final;verif=0.574ms
+5.C;paramètres faibles (q = 4);MESURE;politique;verif=0.036ms
+5.C;octets aléatoires (lecture);MESURE;deserialisation;verif=0.001ms
+5.D;débit;MESURE;1262/s;2000/2000 acceptées

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Gros résultats régénérables avec lancer_tests.sh (types 1, 3, 4)
+corps_*/resultats/type1_prouveurs_malhonnetes/
+corps_*/resultats/type3_serveur/
+corps_*/resultats/type4_fuzzing/

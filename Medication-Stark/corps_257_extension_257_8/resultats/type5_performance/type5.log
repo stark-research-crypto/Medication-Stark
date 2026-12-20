@@ -1,0 +1,75 @@
+==============================================================================
+TYPE 5 : PERFORMANCE (Python pur, temps relatifs)
+==============================================================================
+date            : 2026-12-12 20:53:35
+machine         : x86_64, 2 coeurs, Python 3.13.18
+corps           : Fermat p = 257 = 2^8 + 1, extension F_257[X]/(X^8 - 3), générateur 3, domaine L = 3·<w_M>
+défis           : tirés dans le extension F_{257^8}
+trace           : calendrier de 16 jours J_0..J_15 (1 = dose, 0 = repos)
+contraintes     : C1 booléanité, C2 J(i+2) = J(i+1) xor J(i), C3 J15 = y, C4 graine non nulle
+production      : q = 32 requêtes, facteur 8, 55 bits, politique ≥ 48 bits, preuve de 65413 octets
+
+------------------------------------------------------------------------------
+CLASSE 5.A : Effet des paramètres (N = 16)
+construction : q × facteur d'expansion, médiane de 15 exécutions
+------------------------------------------------------------------------------
+    q   β  bits  preuve ms  vérif ms  taille o
+    8   4     7       5.42      2.56     14853
+   16   4    15       5.59      4.12     28805
+   24   4    23       5.71      5.71     42757
+   32   4    31       5.82      6.97     56709
+   48   4    47       6.19     10.08     84613
+   64   4    56       6.56     13.16    112517
+    8   8    15       9.39      2.65     17413
+   16   8    31       6.17      2.46     33413
+   24   8    47       6.51      3.44     49413
+   32   8    55       6.33      4.47     65413
+   48   8    55       6.72      6.24     97413
+   64   8    55       6.84      8.26    129413
+  => 12 cas ; verdicts : {'MESURE': 12}
+     étapes de rejet / acceptation : {'7 bits': 1, '15 bits': 2, '23 bits': 1, '31 bits': 2, '47 bits': 2, '56 bits': 1, '55 bits': 3}
+
+------------------------------------------------------------------------------
+CLASSE 5.B : Passage à l'échelle en N
+construction : q = 32, facteur 8, médiane de 7
+------------------------------------------------------------------------------
+     N  preuve ms  vérif ms  taille o
+     4       1.82      2.61     26437
+     8       3.27      3.45     44901
+    16       6.19      4.29     65413
+  => 3 cas ; verdicts : {'MESURE': 3}
+     étapes de rejet / acceptation : {'acceptee': 3}
+
+------------------------------------------------------------------------------
+CLASSE 5.C : Coût de la vérification selon l'entrée
+construction : médiane de 50 ; un attaquant ne doit pas coûter plus qu'un client honnête
+------------------------------------------------------------------------------
+  entrée                                          vérif ms  verdict
+  preuve valide                                      4.523  (True, 'acceptee')
+  faux calendrier, naif (rejet au verrou B)          0.916  (False, 'ood')
+  faux calendrier, ood_force (rejet au verrou C)     2.903  (False, 'fri_pliage_final')
+  paramètres faibles (q = 4)                         0.107  (False, 'politique')
+  octets aléatoires (lecture)                        0.001  (False, 'deserialisation')
+  => 5 cas ; verdicts : {'MESURE': 5}
+     étapes de rejet / acceptation : {'acceptee': 1, 'ood': 1, 'fri_pliage_final': 1, 'politique': 1, 'deserialisation': 1}
+
+------------------------------------------------------------------------------
+CLASSE 5.D : Débit de vérification
+construction : 2 000 vérifications de preuves valides sur 2 cœurs
+------------------------------------------------------------------------------
+  2000/2000 acceptées en 5.25 s -> 381 vérifications/s
+  [MESURE  ] débit                                        étape=381/s                2000/2000 acceptées
+  => 1 cas ; verdicts : {'MESURE': 1}
+     étapes de rejet / acceptation : {'381/s': 1}
+
+==============================================================================
+BILAN
+==============================================================================
+5.A   Effet des paramètres (N = 16)                        12 cas  {'MESURE': 12}
+5.B   Passage à l'échelle en N                              3 cas  {'MESURE': 3}
+5.C   Coût de la vérification selon l'entrée                5 cas  {'MESURE': 5}
+5.D   Débit de vérification                                 1 cas  {'MESURE': 1}
+TOTAL                                                      21 cas
+FAILLES : 0
+Temps en Python pur : seuls les rapports entre mesures sont significatifs.
+durée : 9.7 s
